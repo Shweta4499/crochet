@@ -1,0 +1,24 @@
+@import "tailwindcss";
+html {
+    scroll-behavior: smooth;
+  }
+  html, body {
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+  }
+  
+  /* Subtle bounce animation for flower */
+@keyframes flowerBounce {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-4px) rotate(-5deg); }
+  50% { transform: translateY(-8px) rotate(0deg); }
+  75% { transform: translateY(-4px) rotate(5deg); }
+}
+
+.flower-emoji {
+  transition: transform 0.3s, left 0.3s;
+}
+
+.group:hover .flower-emoji {
+  animation: flowerBounce 1s ease-in-out infinite;
+  left: 10px;
+}
